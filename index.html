@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Baby Shower</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- JUEGO -->
+  <div id="juego">
+    <h2>Cuida el huevito 💕</h2>
+
+    <div id="huevo" onclick="alimentar()"></div>
+
+    <p id="mensaje">Haz clic para alimentarlo</p>
+
+    <button id="btnRomper" onclick="romperHuevo()" disabled>
+      Romper el huevito 🥚
+    </button>
+  </div>
+
+  <!-- VIDEO INVITACIÓN -->
+  <div id="videoInvitacion">
+    <video id="video" controls>
+      <source src="Tarjeta de Invitación Baby Showe Rosa.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScUvCisZifeJpiNGYZKsRMOpZzg2eEjRvXCmq3q7QnDWlBAAw/viewform?usp=header"
+       target="_blank">
+      💖 Confirmar asistencia
+    </a>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
+
